@@ -1,2 +1,0 @@
-0000000000000000000000000000000000000000 8b443d587d5d1e6ed03b3cc25fdb48087fb755c1 taz2419 <tusharc2411@gmail.com> 1762270711 +0100	clone: from https://github.com/taz2419/Multi-Object-Tracking-with-Kalman-Filter.git
-8b443d587d5d1e6ed03b3cc25fdb48087fb755c1 bbc8db29b4bcc10ea9293ccc2d7973a1845713d7 taz2419 <tusharc2411@gmail.com> 1763328377 +0100	commit: Implemented tracking of pedestrians with KITTI dataset
